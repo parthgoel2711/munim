@@ -1,0 +1,19 @@
+{
+  "id": "c3",
+  "sender": "+919822000002",
+  "po": "PO-1003",
+  "artifacts": [
+    {
+      "kind": "invoice_text",
+      "path": "invoice.txt"
+    },
+    {
+      "kind": "grn_text",
+      "path": "grn.txt"
+    }
+  ],
+  "expect": {
+    "status": "HOLD",
+    "payable_amount": 0.0
+  }
+}

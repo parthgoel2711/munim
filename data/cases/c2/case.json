@@ -1,0 +1,19 @@
+{
+  "id": "c2",
+  "sender": "+919822000001",
+  "po": "PO-1002",
+  "artifacts": [
+    {
+      "kind": "invoice_text",
+      "path": "invoice.txt"
+    },
+    {
+      "kind": "grn_photo",
+      "path": "grn.png"
+    }
+  ],
+  "expect": {
+    "status": "PARTIAL_PENDING_HUMAN",
+    "payable_amount": 8860.8
+  }
+}

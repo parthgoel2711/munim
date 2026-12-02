@@ -1,0 +1,19 @@
+{
+  "id": "c4",
+  "sender": "+919822000003",
+  "po": "PO-1004",
+  "artifacts": [
+    {
+      "kind": "invoice_pdf",
+      "path": "invoice.pdf"
+    },
+    {
+      "kind": "grn_photo",
+      "path": "grn.png"
+    }
+  ],
+  "expect": {
+    "status": "HOLD",
+    "payable_amount": 0.0
+  }
+}

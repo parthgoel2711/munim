@@ -1,0 +1,20 @@
+{
+  "id": "c1",
+  "sender": "+919822000001",
+  "po": "PO-1001",
+  "artifacts": [
+    {
+      "kind": "invoice_pdf",
+      "path": "invoice.pdf"
+    },
+    {
+      "kind": "grn_voice",
+      "path": "grn.wav",
+      "lang": "hi"
+    }
+  ],
+  "expect": {
+    "status": "APPROVE_PENDING_HUMAN",
+    "payable_amount": 10135.2
+  }
+}

@@ -1,0 +1,13 @@
+[project]
+name = "munim"
+version = "0.1.0"
+description = "Three-way-match purchase desk agent for Indian MSMEs, built on SIE"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = ["sie-sdk", "httpx", "numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pillow", "reportlab"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

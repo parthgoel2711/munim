@@ -1,0 +1,5 @@
+[
+  {"id": "S1", "name": "Shree Ganesh Agencies", "phone": "+919822000001", "gstin": "27AABCS1234F1Z5", "lang": "hi", "credit_limit": 200000, "outstanding": 40000},
+  {"id": "S2", "name": "Jadhav Distributors", "phone": "+919822000002", "gstin": "27AAKFJ5678K1Z2", "lang": "mr", "credit_limit": 150000, "outstanding": 20000},
+  {"id": "S3", "name": "Sai FMCG Traders", "phone": "+919822000003", "gstin": "27AAHFS9012M1Z8", "lang": "en", "credit_limit": 100000, "outstanding": 92000}
+]

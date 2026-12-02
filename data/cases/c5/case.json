@@ -1,0 +1,20 @@
+{
+  "id": "c5",
+  "sender": "+919822000001",
+  "po": "PO-1005",
+  "artifacts": [
+    {
+      "kind": "invoice_text",
+      "path": "invoice.txt"
+    },
+    {
+      "kind": "grn_voice",
+      "path": "grn.wav",
+      "lang": "hi"
+    }
+  ],
+  "expect": {
+    "status": "ASK",
+    "payable_amount": 0.0
+  }
+}

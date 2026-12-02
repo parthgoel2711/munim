@@ -1,0 +1,7 @@
+[
+  {"po": "PO-1001", "supplier": "S1", "lines": [{"sku": "MAG-12", "qty": 20, "rate": 168.0}, {"sku": "PAR-G", "qty": 10, "rate": 540.0}]},
+  {"po": "PO-1002", "supplier": "S1", "lines": [{"sku": "MAG-12", "qty": 20, "rate": 168.0}, {"sku": "PAR-G", "qty": 10, "rate": 540.0}]},
+  {"po": "PO-1003", "supplier": "S2", "lines": [{"sku": "TAT-S", "qty": 15, "rate": 575.0}]},
+  {"po": "PO-1004", "supplier": "S3", "lines": [{"sku": "AAS-5", "qty": 30, "rate": 1180.0}]},
+  {"po": "PO-1005", "supplier": "S1", "lines": [{"sku": "MAG-48", "qty": 10, "rate": 672.0}]}
+]

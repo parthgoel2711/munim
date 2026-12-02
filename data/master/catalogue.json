@@ -1,0 +1,10 @@
+[
+  {"sku": "MAG-12", "name": "Maggi 2-Minute Masala Noodles 70g, carton of 12", "aliases": ["maggi 12 wala box", "maggi masala 12 pack carton", "maggi 12 pcs box", "मैगी १२ वाला डिब्बा"], "unit": "carton", "gst_pct": 12, "rate": 168.0},
+  {"sku": "MAG-48", "name": "Maggi 2-Minute Masala Noodles 70g, carton of 48", "aliases": ["maggi 48 wala box", "maggi masala 48 pack carton", "maggi bada carton", "मैगी ४८ वाला डिब्बा"], "unit": "carton", "gst_pct": 12, "rate": 672.0},
+  {"sku": "PAR-G", "name": "Parle-G Gold Biscuit 800g, carton of 12", "aliases": ["parle g", "parle-g gold", "parleg carton", "पारले जी"], "unit": "carton", "gst_pct": 18, "rate": 540.0},
+  {"sku": "TAT-S", "name": "Tata Salt 1kg, carton of 25", "aliases": ["tata namak", "tata salt box", "tata salt 1kg carton", "टाटा मीठ", "टाटा नमक"], "unit": "carton", "gst_pct": 0, "rate": 575.0},
+  {"sku": "AAS-5", "name": "Aashirvaad Whole Wheat Atta 5kg, bag of 4", "aliases": ["ashirvad atta 5kg", "aashirvaad aata 5 kilo", "ashirwad atta bori", "आशीर्वाद आटा"], "unit": "bag", "gst_pct": 0, "rate": 1180.0},
+  {"sku": "FOR-1", "name": "Fortune Sunflower Oil 1L, carton of 12", "aliases": ["fortune tel 1 litre", "fortune sunflower oil carton", "fortune oil 1l box", "फॉर्च्यून तेल"], "unit": "carton", "gst_pct": 5, "rate": 1860.0},
+  {"sku": "SUR-1", "name": "Surf Excel Easy Wash 1kg, carton of 10", "aliases": ["surf excel 1kg", "surf excel easy wash carton", "सर्फ एक्सेल"], "unit": "carton", "gst_pct": 18, "rate": 1650.0},
+  {"sku": "COL-2", "name": "Colgate Strong Teeth 200g, carton of 48", "aliases": ["colgate 200g", "colgate strong teeth carton", "कोलगेट"], "unit": "carton", "gst_pct": 18, "rate": 3120.0}
+]
